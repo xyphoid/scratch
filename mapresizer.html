@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Map resizer bookmarklet</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: #f4f6f8;
+    color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 2rem;
+    box-sizing: border-box;
+  }
+  .card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    padding: 2.5rem;
+    max-width: 480px;
+    text-align: center;
+  }
+  h1 {
+    font-size: 1.4rem;
+    margin-bottom: 0.75rem;
+  }
+  p {
+    line-height: 1.5;
+    color: #444;
+  }
+  .bookmarklet {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    background: #2563eb;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: grab;
+  }
+  .bookmarklet:hover {
+    background: #1d4ed8;
+  }
+  .hint {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    color: #888;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    
+    <p>Drag the link to your bookmark bar to install it.</p>
+    <a class="bookmarklet" href="javascript:%28function%28%29%7Bvar%20el%3Ddocument.querySelector%28%27.leaflet-map%27%29%7C%7Cdocument.getElementById%28%27leaflet-map%27%29%3Bif%28el%29%7Bel.style.height%3D%271000px%27%3Bwindow.dispatchEvent%28new%20Event%28%27resize%27%29%29%3B%7Delse%7Balert%28%27No%20.leaflet-map%20element%20found%27%29%3B%7D%7D%29%28%29%3B">Resize NB Map</a>
+  </div>
+</body>
+</html>
